@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Loyalty V2 Use Case</title>
+  <style>
+    :root{--bg:#f6f8fb;--card:#ffffff;--muted:#6b7280;--accent:#0f172a}
+    *{box-sizing:border-box}
+    body{font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin:0; background:var(--bg); color:var(--accent)}
+    .container{max-width:1000px;margin:36px auto;padding:20px}
+    header{display:flex;align-items:center;gap:16px}
+    .logo{width:56px;height:56px;border-radius:8px;background:linear-gradient(135deg,#4f46e5,#06b6d4);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700}
+    h1{font-size:20px;margin:0}
+    .subtitle{color:var(--muted);font-size:13px}
+    .grid{display:grid;grid-template-columns:1fr;gap:20px;margin-top:24px}
+    @media(min-width:720px){.grid{grid-template-columns:1fr 1fr}}
+    .card{background:var(--card);border-radius:12px;padding:18px;box-shadow:0 6px 18px rgba(15,23,42,0.06);min-height:260px;display:flex;flex-direction:column;align-items:center;justify-content:flex-start}
+    .card h2{margin:0 0 12px 0}
+    .card img{max-width:100%;border-radius:8px;box-shadow:0 2px 6px rgba(0,0,0,0.1)}
+    footer{margin-top:28px;color:var(--muted);font-size:13px;text-align:center}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <!-- <div class="logo">V2</div> -->
+      <div>
+        <h1>Loyalty Use Case Diagrams</h1>
+      </div>
+    </header>
+
+    <main class="grid">
+      <section class="card">
+        <h2>Loyalty member</h2>
+        <img src="member.png" alt="Diagram for Loyalty member" />
+      </section>
+
+      <section class="card">
+        <h2>Loyalty Admins</h2>
+        <img src="admin.png" alt="Picture for Loyalty Admins" />
+      </section>
+    </main>
+
+    <footer>This website is intended for demonstration purposes only and will be removed after demonstration.</footer>
+  </div>
+</body>
+</html>
